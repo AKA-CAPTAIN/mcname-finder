@@ -5,6 +5,6 @@ Async CLI tool to generate clean 3-5 char Minecraft usernames and check their av
 ## Setup
 
 ```bash
-git clone [https://github.com/AKA-CAPTAIN/mcname-finder.git](https://github.com/AKA-CAPTAIN/mcname-finder.git)
+git clone https://github.com/AKA-CAPTAIN/mcname-finder.git
 cd mcname-finder
 pip install -r requirements.txt
