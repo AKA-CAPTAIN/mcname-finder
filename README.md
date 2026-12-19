@@ -1,14 +1,18 @@
-# MCName Finder
+# mcname finder
 
-Async CLI that generates short Minecraft usernames (3, 4 or 5 characters) and checks which ones are still free through Mojang's API.
+a small python cli that tries short minecraft usernames (3, 4 or 5 letters) and checks if they are free.
+
+## run (this)
 
 ```bash
-git clone https://github.com/AKA-CAPTAIN/mcname-finder.git
-cd mcname-finder
 pip install -r requirements.txt
 python namemc.py
 ```
 
-It prints the candidates it tried and which ones came back available. The Mojang endpoint has rate limits, so do not hammer it.
+the first line installs the packages. the second starts the tool.
+it asks mojang's api about each name and prints the ones nobody uses yet.
+do not run it too often: the api has rate limits.
 
-MIT, copyright (c) 2026 AKA-CAPTAIN.
+## license
+
+mit, copyright (c) 2026 aka-captain
